@@ -1,0 +1,21 @@
+@media only screen and (max-width: 770px) {
+    .section1 img {
+        margin-left: 10%;
+    }
+
+
+    .hero .text {
+        min-width: 10em;
+        width: 100%;
+        font-size: medium;
+        margin: 6px 0;
+    }
+
+    .wrapper-1 .content-1{
+        /* font-size: medium;
+  margin-left: -1em; */
+        display: flex;
+        flex-direction: column;
+
+    }
+}

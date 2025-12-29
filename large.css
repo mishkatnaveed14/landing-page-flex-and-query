@@ -60,9 +60,11 @@
         width: 100%;
         font-size: large;
     }
- .section1 img {
-margin-left: -20%;
- }
+
+    .section1 img {
+        margin-left: -20%;
+    }
+
     .hero {
         overflow-x: hidden;
     }
@@ -88,18 +90,24 @@ margin-left: -20%;
 
 
 @media only screen and (max-width: 850px) {
-.section1 img {
-margin-left: -40%;
-}
-.hero .text p {
+    .section1 img {
+        margin-left: -40%;
+    }
+
+    .hero .text p {
         min-width: 20em;
         width: 100%;
         font-size: medium;
     }
-.wrapper-1 .content-1{
-  font-size: medium;
-  /* margin-right: 8em; */
-  margin-left: -1em;
-}
+
+    .wrapper-1 .content-1 {
+        font-size: medium;
+        /* margin-right: 8em; */
+        margin-left: -1em;
+    }
 
 }
+
+
+
+
