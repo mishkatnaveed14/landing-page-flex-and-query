@@ -1,0 +1,105 @@
+@media only screen and (max-width: 1400px) {
+
+    /* hero section paragraph */
+    /* .hero .text p {
+        width: 20em;
+    } */
+
+    /* section 6 form button */
+    .form .btn {
+        margin-left: 40px;
+        margin-top: -5em;
+    }
+
+    .section1 img {
+        width: 35em;
+    }
+}
+
+@media only screen and (max-width: 1200px) {
+    .section1 img {
+
+        /* margin-right: -7em; */
+        /* border: 2px solid white; */
+        padding-right: 1em;
+
+    }
+
+    .img {
+        margin: 0;
+        padding: 0;
+        position: relative;
+
+    }
+
+    .section1 h1 {
+        font-size: 1.8em;
+    }
+
+    .hero .text p {
+        width: 100%;
+        /* max-width: 19em; */
+        max-width: 118.75%;
+    }
+
+    button {
+        /* display: flex; */
+        margin: 0.8em 0;
+    }
+
+    .img-con img {
+        /* min-width: 20em; */
+        width: 100%;
+        max-width: 600px;
+    }
+}
+
+@media only screen and (max-width: 977px) {
+    .hero .text p {
+        min-width: 19em;
+        width: 100%;
+        font-size: large;
+    }
+ .section1 img {
+margin-left: -20%;
+ }
+    .hero {
+        overflow-x: hidden;
+    }
+
+    .wrappper-1 {
+        min-width: 100%;
+        width: 100%;
+    }
+
+    .img-con img {
+        max-width: 370px;
+    }
+
+    .footer-con1 h2,
+    .footer-con2 h2,
+    .footer-con3 h2,
+    .footer-con4 h2 {
+        font-size: x-large;
+
+    }
+
+}
+
+
+@media only screen and (max-width: 850px) {
+.section1 img {
+margin-left: -40%;
+}
+.hero .text p {
+        min-width: 20em;
+        width: 100%;
+        font-size: medium;
+    }
+.wrapper-1 .content-1{
+  font-size: medium;
+  /* margin-right: 8em; */
+  margin-left: -1em;
+}
+
+}
