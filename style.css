@@ -7,7 +7,7 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
-    font-family: sans-serif;
+    /* font-family: sans-serif; */
     scroll-behavior: smooth;
 }
 
@@ -493,7 +493,7 @@ h1 span {
     transform: scale(1.15) rotate(45deg);
 }
 
-
+/* section 5 styling */
 
 .section5 {
     width: 100%;
@@ -522,7 +522,6 @@ h1 span {
     align-items: center;
     color: white;
 }
-
 .contact-form {
     background-color: white;
     color: black;
