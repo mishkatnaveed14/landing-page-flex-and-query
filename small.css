@@ -54,27 +54,194 @@
 
 
 
-@media only screen and (min-width: 200px)and(max-width: 599px) {
+
+@media only screen and (min-width: 200px) and (max-width: 599px) {
+    * {
+        overflow-x: hidden;
+    }
+
+    header .container h1 {
+        font-size: 24px;
+
+    }
+
+    header {
+        overflow-x: hidden;
+    }
 
 
-    .container .section1{
-        display: flex;
+    header .icon {
+        display: block;
+        color: white;
+        font-size: 28px;
+        cursor: pointer;
+        padding-right: 1em;
+    }
+
+    header .container nav {
+        display: none;
         flex-direction: column;
-        align-items: center;
-        overflow-y: hidden;
+        /* position: absolute;
+        top: 5em;
+        right: 0; */
+        background: black;
+        /* width: 100vw; */
+        padding: 0;
+        text-align: center;
         overflow: hidden;
     }
 
+    header .container nav a {
+        padding: 12px 0;
+        display: block;
+        font-size: 18px;
+    }
+
+    header .icon {
+        display: block;
+        color: white;
+        font-size: 28px;
+        cursor: pointer;
+        padding-right: 1em;
+    }
+
+    header .container nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 5em;
+        right: 0;
+        background: black;
+        width: 100%;
+        padding: 1em 0;
+        text-align: center;
+    }
+
+    header .container nav a {
+        padding: 12px 0;
+        display: block;
+        font-size: 18px;
+    }
+
+    header .icon:hover+nav,
+    header .icon:focus+nav,
+    header nav:hover {
+        /* display: flex; */
+        display: flex;
+    }
+
+    .hero .section1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        overflow-x: hidden;
+    }
+
     .hero .text {
-        width: 80%;
-        padding: 30px 0;
-        margin-top: -1em;
+        width: 90%;
+        padding: 20px 0;
+        margin: 0;
+        margin-top: 3em;
+        text-align: center;
+        align-items: center;
+    }
+
+    .hero .text h1 {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .hero .text p {
+        font-size: 15px;
+        letter-spacing: 1px;
     }
 
     .section1 img {
-        /* position: absolute; */
-        margin-left: -10em;
-        margin: -1em 0;
-        width: 20em;
+        position: relative;
+        left: 11em;
+        margin: 20px 0 0;
+        width: 18em;
+        max-width: 100%;
+
     }
+
+    .button .btn {
+        width: 85%;
+        height: 3.2em;
+    }
+
+    .wrapper .img-con img {
+        position: relative;
+        left: 6em;
+        width: 18em;
+        max-width: 100%;
+        top: 4em;
+        margin-bottom: 0;
+    }
+
+    .wrapper .content {
+        position: relative;
+        left: 0.2em;
+        margin-top: -7em;
+        width: 80%;
+    }
+
+    .section3-text h1 {
+        font-size: 24px;
+
+    }
+
+    .section3-text p {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .sec-container {
+        padding: 0 10px;
+        flex-direction: column;
+        margin-top: -5em;
+    }
+
+    .card i {
+
+        font-size: 3em;
+        font-weight: 700;
+    }
+
+    .card b {
+        font-size: 2em;
+    }
+
+    .card p {
+        font-size: 0.5em;
+        font-weight: 800;
+        line-height: 18px;
+        color: rgb(235, 229, 229);
+    }
+
+    .wrapper-1 .img-con img {
+        position: relative;
+        left: 5em;
+        width: 18em;
+        max-width: 100%;
+        top: 4em;
+        margin-bottom: 0;
+
+    }
+
+    .footer-con1 h2,
+    .footer-con2 h2,
+    .footer-con3 h2,
+    .footer-con4 h2 {
+        font-size: large;
+
+
+    }
+
+    .footer-con p {
+        font-size: 12px;
+    }
+
 }
