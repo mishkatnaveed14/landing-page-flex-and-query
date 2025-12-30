@@ -1,11 +1,4 @@
 @media only screen and (max-width: 1400px) {
-
-    /* hero section paragraph */
-    /* .hero .text p {
-        width: 20em;
-    } */
-
-    /* section 6 form button */
     .form .btn {
         margin-left: 40px;
         margin-top: -5em;
@@ -18,9 +11,6 @@
 
 @media only screen and (max-width: 1200px) {
     .section1 img {
-
-        /* margin-right: -7em; */
-        /* border: 2px solid white; */
         padding-right: 1em;
 
     }
@@ -43,12 +33,11 @@
     }
 
     button {
-        /* display: flex; */
+
         margin: 0.8em 0;
     }
 
     .img-con img {
-        /* min-width: 20em; */
         width: 100%;
         max-width: 600px;
     }
@@ -102,12 +91,7 @@
 
     .wrapper-1 .content-1 {
         font-size: medium;
-        /* margin-right: 8em; */
         margin-left: -1em;
     }
 
 }
-
-
-
-
